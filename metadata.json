@@ -1,0 +1,5 @@
+{
+  "name": "Caritas Debt Manager",
+  "description": "A document processing dashboard for debt counseling tailored for Caritas. Features drag-and-drop upload, foldable data tables, split-view verification, and Excel export.",
+  "requestFramePermissions": []
+}
